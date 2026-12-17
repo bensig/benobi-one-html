@@ -448,7 +448,8 @@ pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
 &lt;hr&gt;
 &lt;h2 id="what-is-pocket-coding"&gt;What is Pocket Coding?&lt;/h2&gt;
 &lt;p&gt;Pocket Coding is a workshop where you build AI tools for your actual work. You leave with something real—an automation, an app, a workflow you&amp;rsquo;ll actually use.&lt;/p&gt;
-&lt;p&gt;We&amp;rsquo;ve taught CPAs to extract data from messy tax documents. Lawyers to parse discovery files and find key evidence. Coaches to build adaptive training systems. Content creators to automate outreach.&lt;/p&gt;</description></item><item><title>Press</title><link>https://benobi.one/press/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://benobi.one/press/</guid><description>&lt;h2 id="press-inquiries"&gt;Press inquiries&lt;/h2&gt;
+&lt;p&gt;We&amp;rsquo;ve taught CPAs to extract data from messy tax documents. Lawyers to parse discovery files and find key evidence. Coaches to build adaptive training systems. Content creators to automate outreach.&lt;/p&gt;</description></item><item><title>Press</title><link>https://benobi.one/press/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://benobi.one/press/</guid><description>&lt;img class="press-hero" src="https://benobi.one/images/benobi-press-q-day.jpg" alt="Q-Day: the day a quantum computer can break the public-key cryptography that secures Bitcoin, banking and the internet."&gt;
+&lt;h2 id="press-inquiries"&gt;Press inquiries&lt;/h2&gt;
 &lt;p&gt;&lt;strong&gt;Email:&lt;/strong&gt; &lt;a href="mailto:press@quantumrekt.com"&gt;press@quantumrekt.com&lt;/a&gt;&lt;br&gt;
 &lt;strong&gt;X:&lt;/strong&gt; &lt;a href="https://x.com/bensig"&gt;@bensig&lt;/a&gt;&lt;/p&gt;
 &lt;p&gt;Available for interviews, expert commentary, technical background and independent analysis.&lt;/p&gt;
