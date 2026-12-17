@@ -342,7 +342,7 @@ pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
 &lt;p&gt;I build AI agent systems and ship AI-powered products. In 2025, I went deep on what I call &amp;ldquo;automate yourself&amp;rdquo; — using Claude, Cursor, and locally fine-tuned models to build and ship products without traditional coding. From my phone, I shipped native iOS, Android, and Apple Watch apps, a multisig Bitcoin wallet, investor portals, prediction markets, and a bestselling book.&lt;/p&gt;
 &lt;p&gt;Currently I&amp;rsquo;m focused on:&lt;/p&gt;
 &lt;ul&gt;
-&lt;li&gt;&lt;strong&gt;&lt;a href="https://xavior.ai"&gt;XAVIOR&lt;/a&gt;&lt;/strong&gt; — An AI customer finder. Describe your ideal customer in plain English; XAVIOR finds matching leads from an AI-enriched database and runs email campaigns from your own domain. Works inside Claude, ChatGPT, and Codex via MCP.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;&lt;a href="https://xavior.ai"&gt;XAVIOR&lt;/a&gt;&lt;/strong&gt; — Grow your network with AI. Describe the people you want to meet in plain English; XAVIOR finds them, drafts a personal first email, and sends it from your own domain. Works inside Claude, ChatGPT, and Codex via MCP.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://benobi.one/mempalace/"&gt;mempalace&lt;/a&gt;&lt;/strong&gt; — An open source memory system for AI agents. Think of it as the missing persistence layer that gives agents real memory across sessions and contexts.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;&amp;lt;REDACTED&amp;gt;&lt;/strong&gt; — A collaborative project exploring AI-only social worlds where digital twins can interact autonomously.&lt;/li&gt;
 &lt;li&gt;&lt;strong&gt;&lt;a href="https://benobi.one/automateyourself/"&gt;Automate Yourself&lt;/a&gt;&lt;/strong&gt; — A workshop teaching founders and creators how to build real products using AI without an engineering background.&lt;/li&gt;
@@ -467,10 +467,10 @@ pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
 &lt;h2 id="xavior-2026"&gt;&lt;a href="https://benobi.one/xavior/"&gt;XAVIOR (2026)&lt;/a&gt;&lt;/h2&gt;
 &lt;div class="portfolio-item"&gt;
  &lt;div class="portfolio-image"&gt;
- &lt;img src="https://benobi.one/images/xavior-ai-square.jpg" alt="XAVIOR AI Customer Finder"&gt;
+ &lt;img src="https://benobi.one/images/xavior-ai-square.jpg" alt="XAVIOR — Grow your network with AI"&gt;
  &lt;/div&gt;
  &lt;div class="portfolio-content"&gt;
-&lt;p&gt;XAVIOR finds your ideal customers and starts the conversation. Describe who you want to reach in plain English — &amp;ldquo;dentists in Texas,&amp;rdquo; &amp;ldquo;CPAs,&amp;rdquo; &amp;ldquo;software engineers&amp;rdquo; — and XAVIOR searches its AI-enriched lead database, queues matches for your review, and runs paced email campaigns from inboxes on your own domain. It also connects to Claude, ChatGPT, and Codex over MCP, so your AI assistant can prep searches, review leads, and draft outreach. Your first 100 leads are free. Currently raising at $12M.&lt;/p&gt;</description></item><item><title>Resources</title><link>https://benobi.one/resources/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://benobi.one/resources/</guid><description>&lt;p&gt;This is a curated list of resources that I find useful / interesting.&lt;/p&gt;
+&lt;p&gt;XAVIOR helps you grow your network with AI. Describe the people you want to meet in plain English — &amp;ldquo;dentists in Texas,&amp;rdquo; &amp;ldquo;CPAs,&amp;rdquo; &amp;ldquo;software engineers&amp;rdquo; — and XAVIOR finds them, puts each match in a queue for your review, and drafts a personal first email. Emails go out at a steady pace from inboxes on your own domain, so replies come straight to you. It also works inside Claude, ChatGPT and Codex over MCP. Your first 100 leads are free. Currently raising at $12M.&lt;/p&gt;</description></item><item><title>Resources</title><link>https://benobi.one/resources/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://benobi.one/resources/</guid><description>&lt;p&gt;This is a curated list of resources that I find useful / interesting.&lt;/p&gt;
 &lt;hr&gt;
 &lt;h1 id="ai-resources"&gt;AI Resources&lt;/h1&gt;
 &lt;h2 id="claude-code"&gt;&lt;a href="https://claude.ai/code"&gt;Claude Code&lt;/a&gt;&lt;/h2&gt;
@@ -491,7 +491,7 @@ pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
 &lt;p&gt;The official Claude Chrome extension brings Claude&amp;rsquo;s AI capabilities directly into your browser. Quickly access Claude from any webpage to help with reading, writing, and analysis tasks.&lt;/p&gt;</description></item><item><title>XAVIOR</title><link>https://benobi.one/xavior/</link><pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate><guid>https://benobi.one/xavior/</guid><description>&lt;div class="mp-page"&gt;
 &lt;div class="mp-hero"&gt;
  &lt;img src="https://benobi.one/images/xavior-ai-square.jpg" alt="XAVIOR" class="mp-logo"&gt;
- &lt;p class="mp-tagline"&gt;Describe your ideal customer. We'll find them.&lt;/p&gt;
+ &lt;p class="mp-tagline"&gt;Grow your network with AI.&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class="mp-stats"&gt;
  &lt;div class="mp-stat"&gt;
@@ -500,7 +500,7 @@ pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
  &lt;/div&gt;
  &lt;div class="mp-stat"&gt;
  &lt;span class="mp-stat-num"&gt;3 steps&lt;/span&gt;
- &lt;span class="mp-stat-label"&gt;Domain → leads → campaign&lt;/span&gt;
+ &lt;span class="mp-stat-label"&gt;Describe → review → reach out&lt;/span&gt;
  &lt;/div&gt;
  &lt;div class="mp-stat"&gt;
  &lt;span class="mp-stat-num"&gt;MCP&lt;/span&gt;
@@ -513,9 +513,9 @@ pdfjsLib.getDocument(url).promise.then(function(pdfDoc_) {
 &lt;/div&gt;
 &lt;div class="mp-section"&gt;
 &lt;h2 id="the-problem"&gt;The Problem&lt;/h2&gt;
-&lt;p&gt;Finding new customers means stitching together a lead list, an enrichment tool, a sending setup, and a sequencer — then babysitting all four.&lt;/p&gt;
-&lt;p&gt;Most of the time goes into setup, not conversations.&lt;/p&gt;
+&lt;p&gt;The people who could change your business are out there. Reaching them usually means a lead list, an enrichment tool, a sending setup and a sequencer — then hours of manual follow-up.&lt;/p&gt;
+&lt;p&gt;Most of the time goes into setup, not into meeting people.&lt;/p&gt;
 &lt;/div&gt;
 &lt;div class="mp-section"&gt;
 &lt;h2 id="what-xavior-does"&gt;What XAVIOR Does&lt;/h2&gt;
-&lt;p&gt;Describe your ideal customer in plain English — &amp;ldquo;dentists in Texas,&amp;rdquo; &amp;ldquo;CPAs,&amp;rdquo; &amp;ldquo;software engineers.&amp;rdquo; XAVIOR searches its AI-enriched lead database, enriches each profile, and writes hyper-targeted outreach.&lt;/p&gt;</description></item></channel></rss>
+&lt;p&gt;Describe the people you want to meet in plain English — &amp;ldquo;dentists in Texas,&amp;rdquo; &amp;ldquo;CPAs,&amp;rdquo; &amp;ldquo;software engineers.&amp;rdquo; XAVIOR finds them, enriches each profile, and drafts a personal first email for each person.&lt;/p&gt;</description></item></channel></rss>
